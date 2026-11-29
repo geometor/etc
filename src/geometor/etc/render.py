@@ -476,7 +476,7 @@ figure:hover .etc-svg-toolbar {
     overflow-wrap: anywhere;
 }
 
-.etc-hud-val .katex {
+.etc-hud-val mjx-container {
     font-size: 1.02em;
 }
 
@@ -737,9 +737,10 @@ INTERACTIVE_SVG_JS = r"""
 
     function renderMathHtml(latexStr, prettyStr) {
         if (!latexStr) return escapeHtml(prettyStr || '');
-        if (typeof window !== 'undefined' && window.katex && typeof window.katex.renderToString === 'function') {
+        if (typeof window !== 'undefined' && window.MathJax && typeof window.MathJax.tex2chtml === 'function') {
             try {
-                return window.katex.renderToString(latexStr, { throwOnError: false, displayMode: false });
+                const node = window.MathJax.tex2chtml(latexStr, { display: false });
+                if (node && node.outerHTML) return node.outerHTML;
             } catch (e) {}
         }
         return '<span class="etc-math-fallback">' + convertLatexFallback(latexStr) + '</span>';

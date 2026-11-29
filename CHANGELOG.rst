@@ -3,6 +3,12 @@ changelog
 
 :project: geometor.etc
 
+0.4.1
+-----
+*2026-11-29*
+
+- **changed**: Migrated interactive SVG HUD math rendering in ``src/geometor/etc/render.py`` from legacy KaTeX calls to native ``MathJax.tex2chtml`` and ``mjx-container`` styling, aligned with the unified ``GeometorStage`` and MathJax v4 standard.
+
 0.4.0
 -----
 *2026-11-19*
