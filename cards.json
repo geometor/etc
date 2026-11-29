@@ -1155,7 +1155,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/etc/changelog.html",
-      "description": "added: Full 73,310-center exact symbolic evaluation engine (field_eval.py) and sharded JSON corpus generator (shards.py) spanning all 37 ETC Parts (X_1–X_73310, zero gaps) across all 7 canonical reference triangles (Heronian (15, 13, 14)…",
+      "description": "changed: Migrated interactive SVG HUD math rendering in src/geometor/etc/render.py from legacy KaTeX calls to native MathJax.tex2chtml and mjx-container styling, aligned with the unified GeometorStage and MathJax v4 standard.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/etc/_static/medallion.svg",
       "image_alt": "changelog"
