@@ -12,7 +12,8 @@
 Antreas P. Hatzipolakis (Founder) — ADGEOM / Euclid / Anopolis Geometry Forums
 ==============================================================================
 
-* **Locus**: Research postings (2014–present)
+**Locus**: Research postings (2014–present)
+
 * **Notes**: Research groups succeeding Hyacinthos as primary sources for new configurations and centers in the ETC.
 
 .. citation-formats::

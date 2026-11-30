@@ -9,7 +9,8 @@
 Clark Kimberling — Collineations, Conjugacies, and Cubics
 =========================================================
 
-* **Locus**: Forum Geometricorum 2 (2002), 21–32
+**Locus**: Forum Geometricorum 2 (2002), 21–32
+
 * **Notes**: Introduces the Hebrew-letter conjugacies (aleph, beth, gimel, daleth, he, waw, zayin) and their cubic loci.
 
 .. citation-formats::
