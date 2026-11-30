@@ -10,7 +10,8 @@
 Nathan Altshiller-Court — College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle
 =================================================================================================================
 
-* **Locus**: 2nd ed., Barnes & Noble, New York (1952)
+**Locus**: 2nd ed., Barnes & Noble, New York (1952)
+
 * **Notes**: Classic treatise on synthetic triangle geometry cited throughout the ETC for historical priority and constructions.
 
 .. citation-formats::

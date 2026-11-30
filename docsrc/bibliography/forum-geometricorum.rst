@@ -10,7 +10,8 @@
 Paul Yiu (Ed.) — Forum Geometricorum
 ====================================
 
-* **Locus**: Florida Atlantic University, Vols. 1–20 (2001–2020)
+**Locus**: Florida Atlantic University, Vols. 1–20 (2001–2020)
+
 * **Notes**: Peer-reviewed journal dedicated to classical Euclidean and modern triangle geometry.
 
 .. citation-formats::

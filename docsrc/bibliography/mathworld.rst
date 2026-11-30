@@ -8,7 +8,8 @@
 Eric W. Weisstein — MathWorld — A Wolfram Web Resource
 ======================================================
 
-* **Locus**: https://mathworld.wolfram.com/
+**Locus**: https://mathworld.wolfram.com/
+
 * **Notes**: Comprehensive online mathematical encyclopedia with interactive illustrations and cross-references for Kimberling centers.
 
 .. citation-formats::
