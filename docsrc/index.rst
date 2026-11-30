@@ -15,26 +15,9 @@ Clark Kimberling's `Encyclopedia of Triangle Centers <https://faculty.evansville
 Books & Visual Guides
 ---------------------
 
-.. container:: etc-home-hero
-
-   .. container:: etc-home-hero-thumb
-
-      .. image:: centers/c-00001-00019/c-00001-00019.svg
-         :alt: Collection 1 Constellation (X_1–X_19) on Heronian (15, 13, 14)
-         :target: centers/index.html
-
-   .. container:: etc-home-hero-body
-
-      .. rubric:: Book Codex
-
-      **Encyclopedia of Triangle Centers** — Complete live corpus of **73,310 triangle centers** (:math:`X_1`–:math:`X_{73310}`, Parts 1–37) and **925 geometric family constellations** evaluated in exact algebraic number fields across all seven canonical reference triangles (Heronian, Right, Kepler, Kimberling, Golden, Gnomon, Equilateral) with Fullscreen App Mode (``F``). Every center from :ref:`X_1 <X_1>` through :ref:`X_73310 <X_73310>` speaks one unified interactive 5-track format.
-
-      .. container:: etc-home-actions
-
-         * :doc:`Live Center Explorer (X_1–X_73310) → <centers/explore>`
-         * :doc:`Browse All 62 Collections → <centers/index>`
-         * :doc:`Collection 1 (X_1–X_19) → <centers/c-00001-00019/index>`
-         * :ref:`Start at X_1 Incenter → <X_1>`
+.. card:: centers/index
+   :layout: hero
+   :highlights: X_1 <X_1>, X_73310 <X_73310>, Live Center Explorer (X_1–X_73310) <centers/explore>
 
 .. container:: etc-home-grid
 
