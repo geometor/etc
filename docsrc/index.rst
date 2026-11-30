@@ -50,7 +50,7 @@ Scholarly Apparatus & Edition
 
       * :doc:`People <people/index>` — Biographical register of classical geometers and modern ETC contributors
       * :doc:`Sources <sources/index>` — Primary archival HTML editions and provenance records (`faculty.evansville.edu/ck6/encyclopedia/ <https://faculty.evansville.edu/ck6/encyclopedia/ETC.html>`_)
-      * :doc:`Bibliography <bibliography>` — Primary monographs, journals, catalogs, and research forums
+      * :doc:`Bibliography </bibliography/index>` — Primary monographs, journals, catalogs, and research forums
       * :doc:`Glossary <glossary>` — Definitions of classical and modern triangle geometry terms, transformations, and derived triangles
 
    .. container:: etc-home-col
@@ -72,7 +72,7 @@ Scholarly Apparatus & Edition
    preambles
    people/index
    sources/index
-   bibliography
+   bibliography/index
    glossary
    about/index
    usage/index
