@@ -13,6 +13,8 @@
 :excerpt: Complete catalog of 73,310 triangle centers (X_1 through X_73310) and 62 thematic collections in exact symbolic algebra.
 :description: Complete live corpus of 73,310 triangle centers (X_1–X_{73310}, Parts 1–37) and 925 geometric family constellations evaluated in exact algebraic number fields across all seven canonical…
 :card_image: centers/c-00001-00019/c-00001-00019.svg
+:kicker: Mathematical Catalog · 1994–present · 73,310 Centers & 62 Families
+:media_style: vector
 
 Encyclopedia of Triangle Centers
 ================================
